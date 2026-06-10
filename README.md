@@ -1,8 +1,17 @@
 # Intro to Data Science and Statistics 101
 ## Application to Germanium Detector Development
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zohim/Intro-to-Data-Science-and-Statistics-101/blob/main/notebooks/ge_detector_demo.ipynb)
+![Python](https://img.shields.io/badge/python-3.9%2B-blue?logo=python&logoColor=white)
+![License](https://img.shields.io/badge/license-MIT-green)
+![REU](https://img.shields.io/badge/Ge--STAR-REU%202026-orange)
+
 > **Ge-STAR REU Seminar Series | June 2026**  
 > Audience: Undergraduate REU students (graduate guests welcome)
+
+---
+
+![Banner](assets/banner.png)
 
 ---
 
@@ -14,11 +23,25 @@ The central message: *data science is disciplined thinking at the intersection o
 
 ---
 
+## 🚀 Quick Start — Open in Google Colab
+
+Click the button below to run the full demo notebook in your browser — no installation required:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zohim/Intro-to-Data-Science-and-Statistics-101/blob/main/notebooks/ge_detector_demo.ipynb)
+
+---
+
+## The Data Science Workflow
+
+![Workflow](assets/workflow_diagram.png)
+
+---
+
 ## Repository Structure
 
 ```
 .
-├── README.md                            ← this file
+├── README.md
 ├── data/
 │   └── ge_detector_sample.csv           ← 15 HPGe/BEGe/PPC detector records
 ├── notebooks/
@@ -27,7 +50,14 @@ The central message: *data science is disciplined thinking at the intersection o
 │   └── GeStar_REU_DataScience_Seminar.pptx   ← 29-slide deck
 ├── outline/
 │   └── GeStar_REU_Seminar_Outline.md    ← full presenter outline
-└── outputs/                             ← generated figures & report (git-ignored)
+└── assets/                              ← figures used in slides & README
+    ├── banner.png
+    ├── workflow_diagram.png
+    ├── eda_overview.png
+    ├── regression_analysis.png
+    ├── anomaly_detection.png
+    ├── correlation_heatmap.png
+    └── demo_overview.png
 ```
 
 ---
@@ -35,6 +65,8 @@ The central message: *data science is disciplined thinking at the intersection o
 ## Demo Notebook — 5 Steps
 
 Each step mirrors a **natural-language prompt** issued to Claude Cowork, with full reproducible Python code:
+
+![Demo Overview](assets/demo_overview.png)
 
 | Step | Prompt Theme | Concepts Covered |
 |------|-------------|-----------------|
@@ -44,6 +76,22 @@ Each step mirrors a **natural-language prompt** issued to Claude Cowork, with fu
 | 4 | Anomaly Detection | Within-group z-scores, domain interpretation |
 | 5 | Report Generation | Automated narrative synthesis |
 | ✦ | Bonus: Correlation Heatmap | Pearson r, multivariate relationships |
+
+---
+
+## Gallery
+
+### Exploratory Data Analysis
+![EDA Overview](assets/eda_overview.png)
+
+### Linear Regression: Crystal Mass → Relative Efficiency
+![Regression](assets/regression_analysis.png)
+
+### Anomaly Detection: Leakage Current
+![Anomaly Detection](assets/anomaly_detection.png)
+
+### Correlation Heatmap
+![Correlation Heatmap](assets/correlation_heatmap.png)
 
 ---
 
@@ -78,9 +126,9 @@ matplotlib
 seaborn
 ```
 
-No additional packages required — the notebook is written to run with the standard scientific Python stack (scipy-free for broad compatibility).
+No additional packages required — the notebook runs with the standard scientific Python stack (scipy-free for broad compatibility). Google Colab has all dependencies pre-installed.
 
-Install dependencies:
+Install locally:
 ```bash
 pip install pandas numpy matplotlib seaborn
 ```
@@ -89,13 +137,19 @@ pip install pandas numpy matplotlib seaborn
 
 ## Running the Notebook
 
+**Option A — Google Colab (recommended, zero setup):**
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/zohim/Intro-to-Data-Science-and-Statistics-101/blob/main/notebooks/ge_detector_demo.ipynb)
+
+**Option B — Local Jupyter:**
 ```bash
-git clone https://github.com/<your-handle>/Intro-to-Data-Science-and-Statistics-101.git
+git clone https://github.com/zohim/Intro-to-Data-Science-and-Statistics-101.git
 cd Intro-to-Data-Science-and-Statistics-101
+pip install pandas numpy matplotlib seaborn
 jupyter notebook notebooks/ge_detector_demo.ipynb
 ```
 
-Or open directly in **VS Code**, **JupyterLab**, or **Google Colab**.
+**Option C — VS Code / JupyterLab:** open the `.ipynb` file directly.
 
 ---
 
@@ -136,6 +190,6 @@ If you use this material in teaching or publications, please cite:
 ```
 Ge-STAR REU Seminar Series (2026). Intro to Data Science and Statistics 101:
 Application to Germanium Detector Development.
-GitHub: https://github.com/<your-handle>/Intro-to-Data-Science-and-Statistics-101
+GitHub: https://github.com/zohim/Intro-to-Data-Science-and-Statistics-101
 Data source: Germanium Detector Database, https://gedb.bicbioeng.org/
 ```
